@@ -1,0 +1,101 @@
+.root
+ {   
+   -fx-background-color: black;
+
+
+ }
+
+ 
+ .label
+ {
+    -fx-font-size: 50px;
+    -fx-text-fill: white;
+ }
+ 
+ .text-field
+ {
+   -fx-border-color: TRANSPARENT;
+   -fx-background-color: linear-gradient(to bottom, #3A3A3A, #0F0F0F);
+   -fx-font-size: 50px;
+   -fx-text-align: right;
+   -fx-background-insets: 0;
+   -fx-background-radius: 0;
+   -fx-text-fill: white;
+   -fx-highlight-fill: transparent;
+   -fx-cursor : none;
+ }
+ 
+  .button
+ {
+    -fx-text-fill: white;
+    -fx-background-color: #AA336A;
+    -fx-background-radius: 10px;
+    -fx-font-size: 20px;
+    -fx-font-weight: 600;
+ }
+ 
+ .button:hover
+ {
+    -fx-background-color: #8B008B;
+    -fx-text-fill: white;
+ }
+ 
+
+ 
+ .list-cell
+  {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+
+}
+
+/* Remove increment/decrement arrow buttons */
+.list-view .scroll-bar:vertical .increment-button,
+.list-view .scroll-bar:vertical .decrement-button
+ 
+ {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+    -fx-shape: "";
+    -fx-opacity: 0;
+    -fx-min-height: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+/* Style the scrollbar track */
+.list-view .scroll-bar:vertical .track 
+{
+    -fx-background-color: transparent;
+}
+
+/* Style the scrollbar thumb (the draggable part) */
+.list-view .scroll-bar:vertical .thumb
+ {
+    -fx-background-color: #d81b60; 
+    -fx-background-radius: 4px;
+    -fx-pref-width: 6px;
+}
+
+/* Optional: hover effect for thumb */
+.list-view .scroll-bar:vertical .thumb:hover
+ {
+    -fx-background-color: #f8bbd0;
+    -fx-effect: dropshadow(gaussian, #d81b60, 5, 0.5, 0, 0);
+}
+
+/* Optional: shrink scrollbar width */
+.list-view .scroll-bar:vertical
+ {
+    -fx-pref-width: 6px;
+    -fx-background-color: transparent;
+}
+
+
+#history-label
+{
+   -fx-font-size: 25px;
+   -fx-font-weight: bold;
+
+}
